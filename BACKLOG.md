@@ -17,12 +17,10 @@ then move it to SHIPPED.md.
 8. Multi-vendor Arabic e-commerce marketplace with a seller dashboard
 
 ## MOBILE (built Thursdays)
-1. (IN PROGRESS — osta-home-services, 2026-12-03) Home-services marketplace (plumbers, electricians, cleaners) with booking and
-   ratings
-2. Property buyer app: saved searches, viewing requests, mortgage calculator
-3. Field sales rep app: offline orders, GPS check-in, daily route, sync
-4. Expense splitter + household budget in EGP with OCR receipts
-5. Car maintenance tracker + workshop booking
-6. Pharmacy refill reminders + medication schedule for families
-7. Freelancer time tracker + invoicing + client payments
-8. Muslim daily companion: prayer times, Qibla, Quran tracker, habit streaks
+1. Property buyer app: saved searches, viewing requests, mortgage calculator
+2. Field sales rep app: offline orders, GPS check-in, daily route, sync
+3. Expense splitter + household budget in EGP with OCR receipts
+4. Car maintenance tracker + workshop booking
+5. Pharmacy refill reminders + medication schedule for families
+6. Freelancer time tracker + invoicing + client payments
+7. Muslim daily companion: prayer times, Qibla, Quran tracker, habit streaks
