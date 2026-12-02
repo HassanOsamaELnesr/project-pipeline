@@ -17,7 +17,7 @@ then move it to SHIPPED.md.
 8. Multi-vendor Arabic e-commerce marketplace with a seller dashboard
 
 ## MOBILE (built Thursdays)
-1. Home-services marketplace (plumbers, electricians, cleaners) with booking and
+1. (IN PROGRESS — osta-home-services, 2026-12-03) Home-services marketplace (plumbers, electricians, cleaners) with booking and
    ratings
 2. Property buyer app: saved searches, viewing requests, mortgage calculator
 3. Field sales rep app: offline orders, GPS check-in, daily route, sync
