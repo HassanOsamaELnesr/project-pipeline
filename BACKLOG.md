@@ -8,7 +8,7 @@ time (empty, public), so a run can push into its repo without asking. A run must
 exactly the repo name listed for its item.
 
 ## WEB (built Mondays)
-1. `aqar-realestate-crm` — Bilingual real-estate CRM + listings portal: lead capture,
+1. `aqar-realestate-crm` (IN PROGRESS — 2026-12-06) — Bilingual real-estate CRM + listings portal: lead capture,
    agent assignment, WhatsApp click-to-chat, viewing scheduler, deal pipeline
 2. `eyada-clinic-booking` — Dental/medical clinic SaaS: online booking, patient
    records, SMS/WhatsApp reminders, invoices
